@@ -1,0 +1,11 @@
+README.md
+setup.py
+gpkg2shp/__init__.py
+gpkg2shp/__main__.py
+gpkg2shp/gpkg2shp.py
+gpkg2shp.egg-info/PKG-INFO
+gpkg2shp.egg-info/SOURCES.txt
+gpkg2shp.egg-info/dependency_links.txt
+gpkg2shp.egg-info/entry_points.txt
+gpkg2shp.egg-info/requires.txt
+gpkg2shp.egg-info/top_level.txt

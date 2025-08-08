@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: gpkg2shp
+Version: 1.0.0
+Summary: Convierte archivos GeoPackage a Shapefile con reproyección opcional y resumen de resultados.
+Author: Kevin Irias
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+Requires-Dist: geopandas
+Requires-Dist: tqdm
+Dynamic: author
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# gpkg2shp
+
+Convierte archivos `.gpkg` a `.shp`, manteniendo o asignando CRS, reproyectando si se desea y generando un resumen.
+
+## Uso
+
+```bash
+gpkg2shp --entrada /ruta/a/geopackages --salida /ruta/a/salida --epsg 4326

@@ -1,0 +1,2 @@
+[console_scripts]
+gpkg2shp = gpkg2shp.gpkg2shp:main
